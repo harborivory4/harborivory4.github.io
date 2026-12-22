@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奇趣阁漫画_奇趣阁漫画官方在线阅读_奇趣阁漫画免费漫画平台</title>
+<meta name="description" content="奇趣阁漫画官方平台，汇聚热血、悬疑、治愈等原创漫画，支持免费在线阅读与每日更新，提供高清画质、书架收藏与作者专栏，随时随地畅享奇趣阁漫画。">
+<meta name="keywords" content="奇趣阁漫画,奇趣阁漫画官网,奇趣阁漫画在线阅读,免费漫画,原创漫画,漫画排行榜">
+<meta name="author" content="奇趣阁漫画">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="奇趣阁漫画_奇趣阁漫画官方在线阅读_奇趣阁漫画免费漫画平台">
+<meta property="og:description" content="奇趣阁漫画官方平台，汇聚热血、悬疑、治愈等原创漫画，支持免费在线阅读与每日更新。">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a3fa3'/%3E%3Cpath d='M18 44V20h8l6 12 6-12h8v24h-7V32l-5 10h-4l-5-10v12z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#4a3fa3;
+  --brand-2:#6c5ce7;
+  --accent:#ffb703;
+  --accent-2:#ef476f;
+  --ink:#1d1b2e;
+  --ink-2:#3a3752;
+  --muted:#6b6884;
+  --line:#e3e0f2;
+  --bg:#f6f4fd;
+  --bg-2:#ffffff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(74,63,163,.12);
+  --shadow-sm:0 4px 14px rgba(74,63,163,.10);
+  --radius:18px;
+  --radius-sm:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,0.9rem + .25vw,1.06rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent-2)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:var(--ink)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.65rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent);
+  font-size:1.05rem;font-weight:900;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;
+  padding:.45rem .75rem;border-radius:10px;font-size:.9rem;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;margin-left:auto;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#efeaff;color:var(--brand)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(255,183,3,.28),transparent 62%),
+    radial-gradient(700px 400px at 5% 108%,rgba(239,71,111,.20),transparent 60%),
+    linear-gradient(150deg,#efeaff 0%,#f8f6ff 46%,#fff7e6 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.05rem);
+  line-height:1.25;margin:.4rem 0 .9rem;letter-spacing:-.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%,rgba(255,183,3,.55) 62%);
+  padding:0 .12em;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-weight:700;font-size:.82rem;
+  padding:.32rem .8rem;border-radius:999px;box-shadow:var(--shadow-sm);
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.12rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{color:#fff;box-shadow:0 14px 32px rgba(74,63,163,.32)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{background:#f2eeff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  max-width:520px;
+}
+.stat{
+  background:rgba(255,255,255,.82);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:.7rem .6rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:24px;box-shadow:0 24px 60px rgba(74,63,163,.28);
+  border:5px solid #fff;
+}
+.hero-badge{
+  position:absolute;left:-.4rem;bottom:1.2rem;
+  background:#fff;border-radius:14px;padding:.55rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:#2cbf7a;display:block}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);margin:.2rem 0 .5rem;line-height:1.3;
+}
+.sec-head p{color:var(--muted);margin:0}
+.tag-line{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent-2);text-transform:uppercase;
+}
+.alt-bg{background:var(--bg-2);border-block:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(74,63,163,.20);border-color:#cfc7f5}
+.card-media{position:relative;background:#ece9fb}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.chip{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(29,27,46,.78);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.4}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.meta-row{
+  display:flex;align-items:center;gap:.7rem;margin-top:auto;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  background:#f4f2ff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.28rem .68rem;font-size:.8rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.icon-btn:hover{background:#e8e3ff;color:var(--brand)}
+.icon-btn.on{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.starred{background:var(--accent);border-color:var(--accent);color:#2b2200}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow-sm);margin-bottom:1.5rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px;
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.4rem .75rem;
+}
+.search-box input{
+  border:0;background:transparent;flex:1;font:inherit;color:var(--ink);
+  padding:.28rem 0;min-width:0;
+}
+.search-box input:focus{outline:none}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(108,92,231,.16)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  background:#f4f2ff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.84rem;font-weight:700;
+  transition:all .2s;
+}
+.tag-btn:hover{background:#e8e3ff}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+
+/* Step list */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  counter-increment:s;position:relative;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 4rem;box-shadow:var(--shadow-sm);
+  transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:#cfc7f5;transform:translateX(4px)}
+.step::before{
+  content:counter(s);position:absolute;left:1.1rem;top:1.05rem;
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:var(--shadow-sm);
+}
+.step h3{margin:0 0 .3rem;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Article / prose */
+.prose{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow-sm);
+}
+.prose h3{margin:1.6rem 0 .5rem;font-size:1.15rem}
+.prose h3:first-child{margin-top:0}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose ul{padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin-bottom:.5rem}
+.note{
+  background:linear-gradient(135deg,#fff8e6,#fff1d6);
+  border-left:5px solid var(--accent);border-radius:12px;
+  padding:1rem 1.1rem;margin:1.2rem 0;
+}
+.note strong{color:#8a6200}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .plus{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#f0edff;color:var(--brand);display:grid;place-items:center;
+  font-weight:900;font-size:.9rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--muted);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* Authors */
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+.author-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(74,63,163,.18)}
+.author-card img{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;
+  border:3px solid #f0edff;
+}
+.author-card h3{margin:0 0 .25rem;font-size:1rem}
+.author-card p{margin:0 0 .8rem;font-size:.85rem;color:var(--muted)}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#6a4fd0 55%,#8a5fe0);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  box-shadow:0 24px 54px rgba(74,63,163,.30);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.8vw,1.9rem);color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;min-width:0;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.15);color:#fff;border-radius:12px;
+  padding:.7rem .9rem;font:inherit;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.22)}
+.cta-form button{
+  border:0;border-radius:12px;padding:.7rem 1.3rem;font-weight:800;
+  background:var(--accent);color:#2b2200;transition:transform .2s,box-shadow .2s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.form-msg{font-size:.85rem;color:var(--accent);min-height:1.2em;margin-top:.5rem;width:100%}
+
+/* Footer */
+.site-footer{
+  background:#211d3c;color:#cfcbe6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+  margin-top:clamp(1.5rem,4vw,3rem);
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.88rem;line-height:1.8;color:#a9a4c9;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#cfcbe6}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8f89b3;
+}
+.badge-line{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+
+/* Toast & Top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1b2e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(74,63,163,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(74,63,163,.14);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;margin:0;gap:.1rem}
+  .main-nav a{padding:.65rem .8rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+  .step{padding-left:3.6rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .stat{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:.6rem .9rem}
+  .header-inner{gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="奇趣阁漫画首页">
+      <span class="logo-mark" aria-hidden="true">奇</span>
+      <span>奇趣阁漫画</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">热门作品</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#creators">签约作者</a></li>
+        <li><a href="#culture">漫迷说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入书架</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">每日更新 · 高清正版</span>
+        <h1>奇趣阁漫画：把每一次翻页，都变成<em>奇趣</em>的冒险</h1>
+        <p class="lead">奇趣阁漫画是一个专注原创中文漫画的在线阅读平台。这里有热血少年、都市悬疑、治愈日常与国风幻想，章节高清、加载轻快，支持书架收藏、离线缓存与多端同步，让奇趣阁漫画陪你走完每天的碎片时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始阅读作品</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读指南</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>1,200+</b><span>连载作品</span></div>
+          <div class="stat" role="listitem"><b>380位</b><span>签约作者</span></div>
+          <div class="stat" role="listitem"><b>96%</b><span>读者好评</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=80" alt="奇趣阁漫画读者正在翻阅彩色漫画书页" loading="eager" width="900" height="640">
+        <div class="hero-badge"><i aria-hidden="true"></i>今日已更新 128 话</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Editor's Pick</span>
+        <h2>奇趣阁漫画热门作品榜</h2>
+        <p>从本周真实阅读数据中挑选出的高人气连载，涵盖热血、悬疑、治愈与国风四条主线。点击卡片上的按钮，可以为喜欢的作品点赞或加入收藏。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索作品名、作者或题材，如：赛博、北岭" aria-label="搜索奇趣阁漫画作品">
+        </label>
+        <div class="tags" id="tagFilter" role="group" aria-label="按题材筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="热血">热血</button>
+          <button class="tag-btn" data-tag="悬疑">悬疑</button>
+          <button class="tag-btn" data-tag="治愈">治愈</button>
+          <button class="tag-btn" data-tag="国风">国风</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 部作品，按人气排序展示。</p>
+
+      <div class="grid g3" id="workGrid">
+
+        <article class="card" data-tag="热血" data-key="星轨拳王 陈野 竞技 少年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《星轨拳王》热血拳击场景插画" loading="lazy" width="700" height="440">
+            <span class="chip">热血连载</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨拳王</h3>
+            <p>宇宙拳赛少年陈野，用一副旧拳套挑战星盟冠军。每周三、周六更新。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="2864" aria-label="为星轨拳王点赞">👍 <span>2864</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏星轨拳王">☆ 收藏</button>
+              <span>作者：陈野</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港档案 沈知远 推理 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《雾港档案》雾气笼罩的港口城市夜景" loading="lazy" width="700" height="440">
+            <span class="chip">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>港口迷雾中失踪的货轮，牵出一座城市的旧案。每格画面都埋着线索。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="3120" aria-label="为雾港档案点赞">👍 <span>3120</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏雾港档案">☆ 收藏</button>
+              <span>作者：沈知远</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-key="猫街便利店 林小满 日常 温暖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《猫街便利店》街角小店与橘猫的温暖画面" loading="lazy" width="700" height="440">
+            <span class="chip">治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>猫街便利店</h3>
+            <p>深夜十一点的便利店，橘猫店长和一位失意的上班族，交换了三十个夜晚。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="2418" aria-label="为猫街便利店点赞">👍 <span>2418</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏猫街便利店">☆ 收藏</button>
+              <span>作者：林小满</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="国风" data-key="山河折扇 云舟 古风 江湖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《山河折扇》国风山水与江湖人物" loading="lazy" width="700" height="440">
+            <span class="chip">国风幻想</span>
+          </div>
+          <div class="card-body">
+            <h3>山河折扇</h3>
+            <p>一把可收山河的折扇，一位不肯拔剑的剑客，写尽江湖里的克制与温柔。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="2057" aria-label="为山河折扇点赞">👍 <span>2057</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏山河折扇">☆ 收藏</button>
+              <span>作者：云舟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热血" data-key="钢铁放学后 郑北 机甲 校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《钢铁放学后》校园机甲训练场" loading="lazy" width="700" height="440">
+            <span class="chip">校园机甲</span>
+          </div>
+          <div class="card-body">
+            <h3>钢铁放学后</h3>
+            <p>放学后的社团活动是操控机甲。少年们用废铁拼出的机器，迎战全城联赛。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="1795" aria-label="为钢铁放学后点赞">👍 <span>1795</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏钢铁放学后">☆ 收藏</button>
+              <span>作者：郑北</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="第七号电梯 何未 都市怪谈 短篇">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="奇趣阁漫画《第七号电梯》老式公寓电梯与昏黄灯光" loading="lazy" width="700" height="440">
+            <span class="chip">都市怪谈</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号电梯</h3>
+            <p>一栋老居民楼里，只有七号电梯在凌晨能按亮顶层的按钮。短篇恐怖单元。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="1541" aria-label="为第七号电梯点赞">👍 <span>1541</span></button>
+              <button class="icon-btn fav-btn" aria-label="收藏第七号电梯">☆ 收藏</button>
+              <span>作者：何未</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">How It Works</span>
+        <h2>三步读懂奇趣阁漫画在线阅读方式</h2>
+        <p>奇趣阁漫画不需要复杂注册，也不必等待跳转。下面是大多数新读者熟悉的阅读路径，三步即可进入正片。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>挑选题材，锁定第一本</h3>
+          <p>在奇趣阁漫画的作品榜里按题材、作者或关键词筛选，看分类、更新频率与章节标题，比看描述更快找到喜欢的风格。</p>
+        </div>
+        <div class="step">
+          <h3>加入书架，自动记录进度</h3>
+          <p>点击作品卡片上的收藏按钮，这部奇趣阁漫画就会进入你的书架。下次打开，阅读进度与已读章节会自动对齐，不必重新翻找。</p>
+        </div>
+        <div class="step">
+          <h3>高清阅读，随时缓存离线</h3>
+          <p>阅读页采用纵向滚动与清晰画质两种模式，弱网环境下也能继续翻页。工作日看几话，周末一次补完一整卷，是许多读者的习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creators" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Creators</span>
+        <h2>签约作者与奇趣阁漫画的创作现场</h2>
+        <p>奇趣阁漫画坚持为创作者提供稳定的分账与选题支持。以下四位作者的作品，长期占据站内人气与口碑榜单。</p>
+      </div>
+      <div class="grid g4">
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="人物肖像：奇趣阁漫画热血题材作者陈野" loading="lazy" width="300" height="300">
+          <h3>陈野</h3>
+          <p>《星轨拳王》主笔，擅长用动态分镜表现拳赛节奏，连载四年未断更。</p>
+          <button class="icon-btn" data-toast="已关注作者陈野">+ 关注</button>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="人物肖像：奇趣阁漫画悬疑题材作者沈知远" loading="lazy" width="300" height="300">
+          <h3>沈知远</h3>
+          <p>推理漫画《雾港档案》编剧兼绘画，习惯先用时间线图梳理案件。</p>
+          <button class="icon-btn" data-toast="已关注作者沈知远">+ 关注</button>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=80" alt="人物肖像：奇趣阁漫画治愈题材作者林小满" loading="lazy" width="300" height="300">
+          <h3>林小满</h3>
+          <p>《猫街便利店》作者，以低饱和配色与生活化对白呈现城市夜晚的柔软面。</p>
+          <button class="icon-btn" data-toast="已关注作者林小满">+ 关注</button>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="人物肖像：奇趣阁漫画国风题材作者云舟" loading="lazy" width="300" height="300">
+          <h3>云舟</h3>
+          <p>国风幻想《山河折扇》作者，偏爱留白构图与克制叙事，画风清朗。</p>
+          <button class="icon-btn" data-toast="已关注作者云舟">+ 关注</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Community</span>
+        <h2>漫迷说：奇趣阁漫画的评论区与专栏</h2>
+        <p>读者如何评价奇趣阁漫画的更新节奏、画质与阅读体验？下面整理了站内专栏与评论区的高频反馈，并回应了创作者与读者的共同关心。</p>
+      </div>
+      <div class="prose">
+        <h3>读者最常提到的三件事</h3>
+        <p>在奇趣阁漫画的评论区，出现频率最高的是“更新稳定”“画质清晰”“没有中间广告”。之所以能保持这样的节奏，是因为平台把连载排期前置到季度计划，作者提交粗稿后即可进入排期，避免临时跳票；而图片端采用按需加载与自适应压缩，手机端单话平均加载时间控制在两秒以内。</p>
+        <p>第二类反馈来自题材的丰富度。读者对奇趣阁漫画热血与国风线的讨论尤其活跃，常有人在专栏里比较不同作者的打斗分镜与情绪铺垫。悬疑向作品的读者则更愿意逐格截图、讨论伏笔，这类深度评论每月能积累数万条长评，成为后续选题的重要参考。</p>
+        <div class="note">
+          <strong>编辑小记：</strong>近期站内对“单元短篇”需求上升明显，平台已把短篇栏目从每周两更提升到每周四更，并在首页为短篇作品保留固定入口。
+        </div>
+        <h3>关于评论区氛围</h3>
+        <p>奇趣阁漫画对评论区执行温和治理：剧透内容自动折叠，恶意引战限流，作者可自主开启“创作手记”置顶。读者反馈，这种机制让讨论更能聚焦作品本身，也减少了新人不敢发言的顾虑。</p>
+        <p>面向创作者，平台每季度举办一次分镜工作坊，邀请资深主笔拆解章节节奏。过去一年里，有四十余位新人从专题练习中走出，拿到第一部的连载合约。平台希望奇趣阁漫画不只是阅读的地方，也是能持续长出故事的地方。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2>常见问答：关于奇趣阁漫画的阅读与使用</h2>
+        <p>点击任意问题即可展开答案，内容包括阅读权限、更新节奏、书架同步与投稿方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">奇趣阁漫画需要付费才能阅读吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>绝大多数连载作品可免费阅读，部分抢先章节需要登录后解锁体验。平台不设强制付费门槛，也希望读者在能力范围内支持喜欢的作者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每部作品会在页面标注更新日，通常为周更或双周更；短篇与单元故事按系列集中更新。首页右侧的更新日历会同步当日上线的全部章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">书架和阅读进度能跨设备同步吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。登录同一账号后，奇趣阁漫画的书架、收藏与已读章节会随账号同步，换手机继续阅读时进度保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以向奇趣阁漫画投稿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎投稿。提交作品简介、前三话分镜与人物设定即可进入初审，一般十个工作日内给出反馈。平台会为入选的新人提供分镜评析与排期支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么部分章节图片加载较慢？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常与网络环境或图片缓存有关。奇趣阁漫画会按屏幕与网速自适应压缩画质，弱网时建议开启阅读页的省流模式，可显著减少等待时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的故事，交给奇趣阁漫画</h2>
+          <p>无论你正在画第一话，还是准备开启新的连载，都可以留下联系方式。我们会在审核后主动联系，介绍排期规则与分账方式，也欢迎你在站内推荐给喜欢漫画的朋友。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="email" id="ctaEmail" placeholder="输入你的邮箱，接收投稿指南" aria-label="请输入邮箱" required>
+            <button type="submit">获取指南</button>
+            <span class="form-msg" id="ctaMsg" aria-live="polite"></span>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="badge-line"><span class="logo-mark" aria-hidden="true">奇</span> 奇趣阁漫画</div>
+        <p>奇趣阁漫画专注原创中文漫画的在线阅读与创作生态，提供热血、悬疑、治愈、国风等多元题材，坚持每日稳定更新与高清画质体验。欢迎读者与创作者一起，把好奇变成故事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">热门作品榜</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#creators">签约作者</a></li>
+          <li><a href="#culture">漫迷说</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#join">作者投稿入口</a></li>
+          <li><a href="#faq">书架与进度同步</a></li>
+          <li><a href="#works">题材筛选与搜索</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 奇趣阁漫画 · 在线阅读与创作平台</span>
+      <span>内容仅供阅读与交流，作品版权归作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.qiquge-comic.example/#website",
+      "name":"奇趣阁漫画",
+      "url":"https://www.qiquge-comic.example/",
+      "description":"奇趣阁漫画官方在线阅读平台，汇聚热血、悬疑、治愈、国风等原创漫画。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.qiquge-comic.example/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.qiquge-comic.example/#brand",
+      "name":"奇趣阁漫画",
+      "url":"https://www.qiquge-comic.example/",
+      "logo":"https://www.qiquge-comic.example/logo.png",
+      "slogan":"把每一次翻页，都变成奇趣的冒险"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.qiquge-comic.example/#organization",
+      "name":"奇趣阁漫画",
+      "url":"https://www.qiquge-comic.example/",
+      "foundingDate":"2018-05-20",
+      "sameAs":["https://www.qiquge-comic.example/about"]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Filter + search ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var keyOk = (!q) || key.indexOf(q) !== -1;
+      var visible = tagOk && keyOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = activeTag === 'all' ? '全部题材' : activeTag + '题材';
+    var qPart = q ? '，关键词“' + searchInput.value.trim() + '”' : '';
+    resultHint.textContent = '在' + label + qPart + '下，共找到 ' + shown + ' 部奇趣阁漫画作品。';
+    if(shown === 0){
+      resultHint.textContent = '没有匹配的奇趣阁漫画作品，试试“热血”“悬疑”或换一个关键词。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- Like / Favorite ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count -= 1;
+        btn.setAttribute('data-count', count);
+        span.textContent = count;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        btn.classList.add('liked');
+        count += 1;
+        btn.setAttribute('data-count', count);
+        span.textContent = count;
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这部奇趣阁漫画点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('starred');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入书架收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Author follow buttons ---------- */
+  document.querySelectorAll('.author-card .icon-btn[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.textContent = on ? '✓ 已关注' : '+ 关注';
+      toast(on ? btn.getAttribute('data-toast') : '已取消关注');
+    });
+  });
+
+  /* ---------- Newsletter form ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var ctaMsg = document.getElementById('ctaMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (ctaEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      ctaMsg.textContent = '请填写有效的邮箱地址，方便发送投稿指南。';
+      ctaEmail.focus();
+      return;
+    }
+    ctaMsg.textContent = '已收到，投稿指南将发送至 ' + v + '。';
+    toast('订阅成功，已保存你的投稿联系方式');
+    ctaForm.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
